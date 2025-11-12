@@ -1,0 +1,156 @@
+* {
+    --accent: #1e88e5;
+    --bg-color: #1e88e523;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+}
+
+.banner {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    background-color: var(--accent);
+    margin: 0;
+    padding: 0px;
+    padding-bottom: 20px;
+    padding-top: 20px;
+    width: 100%;
+    color: aliceblue;
+    font-size: 1.5rem;
+}
+
+.banner p {
+    flex-basis: 100%;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 20px;
+    opacity: 90%;
+}
+nav {
+    color: aliceblue;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.893);
+    padding: 15px 0;
+
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover {
+    padding: 10px;
+    background-color: var(--accent);
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    border-radius: 5px;
+}
+
+main {
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+h3 {
+    flex-basis: 100%;
+    text-align: center;
+    padding-top: 10px;
+    font-size: 20px;
+    opacity: 90%;
+    padding-bottom: 10px;
+}
+
+main p {
+    flex-basis: 100%;
+    text-align: center;
+    padding-top: 0px;
+    font-size: 17px;
+    opacity: 90%;
+    padding-bottom: 20px;
+}
+
+img {
+    width: 300px;
+    height: 300px;
+    border: 1px solid white;
+    background-color: aliceblue;
+    -webkit-border-radius: 10px;
+    -moz-border-radius: 10px;
+    -ms-border-radius: 10px;
+    -o-border-radius: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px #00000077;
+    padding-bottom: 30px;
+}
+
+table {
+    width: 90%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.479);
+    -webkit-border-radius: 5px;
+    -moz-border-radius: 5px;
+    -ms-border-radius: 5px;
+    -o-border-radius: 5px;
+    border-radius: 5px;
+    padding-top: 30px;
+}
+
+thead {
+    background-color: var(--accent);
+}
+
+th {
+    border: 1px solid white;
+    color: white;
+    padding: 5px;
+}
+
+tbody {
+    align-items: center;
+    text-align: center;
+}
+
+td {
+    padding: 5px;
+}
+
+.odd {
+    background-color: #f9f9f9;
+}
+
+.exp, .sk {
+    width: 20%;
+}
+
+footer {
+    color: aliceblue;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.893);
+    padding: 15px 0;
+    position: fixed;
+    bottom: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.qf, .in {
+    width: 42%;
+}
